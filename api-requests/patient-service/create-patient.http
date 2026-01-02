@@ -1,0 +1,13 @@
+### GET request to example server
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name": "John Doe Kafka Test",
+  "email": "Kafka_test22@exemple.com",
+  "address": "123 main stree22",
+  "dateOfBirth": "1996-03-05",
+  "registeredDate": "2025-08-08"
+}
+
+###
